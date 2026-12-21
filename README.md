@@ -1,38 +1,22 @@
-# Projeto Conta Banco
+# Conta Banco
 
-Simulador de conta bancaria em Java com operacoes basicas.
+Exercício de orientação a objetos em Java que representa uma conta corrente ou poupança em memória. Foi feito para praticar classes, atributos, métodos e alterações de estado, não para executar transações reais.
 
-## Descricao
+## O que executar
 
-Aplicacao console que modela operacoes bancarias basicas para uma conta corrente (CC) ou poupanca (CP).
-
-## Funcionalidades
-
-- Abrir conta (CC ou CP)
-- Fechar conta
-- Depositar valor
-- Sacar valor
-- Pagar mensalidade
-- Exibir estado atual da conta
-
-## Tecnologias
-
-- **Linguagem:** Java (pura)
-- **Dependencias:** Nenhuma
-- **IDE:** IntelliJ IDEA
-
-## Como Rodar
+Com um JDK instalado, use o terminal na raiz do repositório:
 
 ```bash
-# Compile
 javac -d out src/ContaBanco.java src/Main.java
-
-# Execute
 java -cp out Main
 ```
 
-Ou abra no IntelliJ IDEA e execute `Main.java`.
+O exemplo abre uma conta corrente e imprime seu estado. Nesta versão, a demonstração mostra saldo inicial de **0,0**, com a conta ativa e sem titular preenchido. Não há entrada interativa.
 
-## Licenca
+## Estrutura e limites
 
-MIT License - Diego Vieira
+- [`ContaBanco.java`](src/ContaBanco.java) guarda tipo, titular, saldo e status. A classe tem métodos de abertura, fechamento, depósito, saque e mensalidade. O fechamento é recusado enquanto houver saldo ou débito.
+- [`Main.java`](src/Main.java) demonstra apenas a abertura e a exibição do estado.
+- As regras de saldo inicial, seleção de tipo e validação de valores não estão completas. O projeto não usa banco de dados, interface gráfica ou bibliotecas externas.
+
+Um teste manual inicial é conferir tipo e status na saída do console.
